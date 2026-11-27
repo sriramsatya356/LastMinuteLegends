@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LastMinuteLegends</string>
+    <string name="loading">Loading LastMinuteLegends…</string>
+    <string name="offline_title">You’re offline</string>
+    <string name="offline_message">Connect to the internet, then try again.</string>
+    <string name="retry">Try again</string>
+    <string name="page_error_title">This page could not be loaded</string>
+    <string name="page_error_message">Check your connection or try again in a moment.</string>
+    <string name="download_error">This download could not be started.</string>
+</resources>
